@@ -36,6 +36,8 @@
 | JM Advincula |
 | Inbanez Alfon Franc |
 
+10/7/2026 100 Points
+
 October 2026
 
 ---
@@ -277,7 +279,7 @@ sql/             # database dump/seed
 
 ## Testing & Verification
 
-- Full suite: **193 tests passed, 6 subtests passed**
+- Full suite: **244 tests passed, 20 subtests passed**
   (`.\.venv\Scripts\python.exe -m pytest -q --ds=mysite.settings_sqlite`)
 - `manage.py check` returns no issues
 - `node --check` clean for `static/js/app-ui.js`, `static/js/news-feed.js`,
@@ -338,7 +340,7 @@ participant profiles use an anonymous signed-cookie `hermes_reader`.
 | # | Steps | Expected Result | Success Criteria |
 | --- | --- | --- | --- |
 | 1 | Install PWA: open `/news/`, use the Chrome install prompt / "Add to home screen" | PWA installed, app shell loads without browser UI | Install accepted; `/news/` reloads in standalone mode |
-| 2 | Browse: land on `/`, navigate to `/news/`, observe the feed | Landing shows latest items; 24 configured feeds available | Feed loads with at least one article card |
+| 2 | Browse: land on `/`, navigate to `/news/`, observe the feed | Landing shows latest items; 30 configured feeds available | Feed loads with at least one article card |
 | 3 | Search: enter a term in `/news/?q=` and watch autocomplete | Autocomplete returns at least one matching suggestion | Suggestion appears within 600 ms and matches the term |
 | 4 | Filter: use source/topic/from/to/saved/unread filters | Results narrow to the selected source/topic/date range | Filter chips apply; item count drops accordingly |
 | 5 | Save search: set filters, click "Save search", then restore it | Saved search persists and restores the same filters | Chip appears; restore yields the same results |
